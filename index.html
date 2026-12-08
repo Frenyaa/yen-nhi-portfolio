@@ -302,15 +302,15 @@
             <div class="exp-type" data-lang="vi">Trợ lý Nghiên cứu Phân tích Dữ liệu</div>
           </div>
           <div class="exp-body">
-            <h3 data-lang="en">International Conference — Restaurant RAG Chatbot Dataset</h3>
-            <h3 data-lang="vi">Hội nghị Quốc tế RIVF 2025 — Dữ liệu Chatbot RAG Ngành Nhà hàng</h3>
+            <h3 data-lang="en">Published Paper (4th Author) — Developing a RAG-Based LLaMA Chatbot for Restaurant Customer Service</h3>
+            <h3 data-lang="vi">Bài báo IEEE RIVF 2025 (Đồng tác giả thứ 4) — Chatbot LLaMA kết hợp RAG cho Nhà hàng</h3>
             <ul class="clean-list">
-              <li data-lang="en">Collected, cleaned, and structured restaurant customer-service data for a RAG-based chatbot project.</li>
-              <li data-lang="vi">Thu thập, làm sạch và chuẩn hóa dữ liệu chăm sóc khách hàng nhà hàng cho hệ thống chatbot RAG.</li>
-              <li data-lang="en">Organized <strong>8,601 Q&amp;A samples</strong> across <strong>6 topic categories</strong> including menu, dish, incident, practical scenarios, general inquiries, and others.</li>
-              <li data-lang="vi">Tổ chức <strong>8.601 mẫu hỏi đáp (Q&amp;A)</strong> theo <strong>6 nhóm chủ đề</strong>: thực đơn, món ăn, sự cố, tình huống thực tế, câu hỏi chung và nhóm khác.</li>
-              <li data-lang="en">Performed preprocessing, validation, and consistency checks to improve dataset quality for model training and evaluation.</li>
-              <li data-lang="vi">Thực hiện tiền xử lý, kiểm định và đối soát tính nhất quán nhằm nâng cao chất lượng tập dữ liệu huấn luyện và đánh giá.</li>
+              <li data-lang="en">Collected, cleaned, and structured restaurant customer-service data (Kimochi Sushi) for a RAG-based chatbot project.</li>
+              <li data-lang="vi">Thu thập, làm sạch và chuẩn hóa dữ liệu chăm sóc khách hàng nhà hàng (Kimochi Sushi) cho hệ thống chatbot RAG.</li>
+              <li data-lang="en">Organized <strong>8,601 Q&amp;A samples</strong> (7,810 train / 791 test) across <strong>6 topic categories</strong> including menu, dish, incident, practical scenarios, general inquiries, and others.</li>
+              <li data-lang="vi">Tổ chức <strong>8.601 mẫu hỏi đáp (Q&amp;A)</strong> (7.810 train / 791 test) theo <strong>6 nhóm chủ đề</strong>: thực đơn, món ăn, sự cố, tình huống thực tế, câu hỏi chung và nhóm khác.</li>
+              <li data-lang="en">Performed preprocessing, validation, and team cross-checking to improve dataset quality for LoRA fine-tuning (LLaMA 3.2-1B-Instruct) and hybrid Qdrant + BM25 retrieval.</li>
+              <li data-lang="vi">Thực hiện tiền xử lý, kiểm định và đối soát chéo cùng nhóm để nâng cao chất lượng dữ liệu cho fine-tuning LoRA (LLaMA 3.2-1B-Instruct) và truy hồi lai Qdrant + BM25.</li>
               <li data-lang="en">Contributed to model evaluation using <strong>ROUGE</strong>, <strong>BERTScore</strong>, and <strong>RAGAS</strong> metrics.</li>
               <li data-lang="vi">Tham gia đánh giá mô hình với các thước đo <strong>ROUGE</strong>, <strong>BERTScore</strong> và <strong>RAGAS</strong>.</li>
             </ul>
@@ -463,24 +463,30 @@
         <article class="project-card">
           <div>
             <div class="pill-row">
-              <span class="pill accent">RAG Dataset &amp; Evaluation</span>
-              <span class="pill">RIVF 2025 · 8,601 Samples</span>
+              <span class="pill accent">IEEE RIVF 2025 · 4th Author</span>
+              <span class="pill">8,601 Samples</span>
             </div>
-            <h3 data-lang="en">Restaurant Customer-Service RAG Chatbot Dataset</h3>
-            <h3 data-lang="vi">Tập dữ liệu Chatbot RAG Chăm sóc Khách hàng Nhà hàng</h3>
+            <h3 data-lang="en">Developing a RAG-Based LLaMA Chatbot for Restaurant Customer Service</h3>
+            <h3 data-lang="vi">Phát triển Chatbot LLaMA tích hợp RAG cho Chăm sóc Khách hàng Nhà hàng</h3>
             <p data-lang="en">
-              Collected, cleaned, and validated 8,601 Q&amp;A pairs across 6 topic categories (menu, dish, incident, practical scenarios, general inquiries, others) and evaluated RAG model outputs with ROUGE, BERTScore, and RAGAS.
+              Published at 2025 IEEE RIVF (pp. 810–815). Curated and cross-checked 8,601 Vietnamese Q&amp;A pairs across 6 categories, paired with LoRA fine-tuned LLaMA 3.2-1B-Instruct, hybrid Qdrant + BM25 retrieval, and ROUGE / BERTScore / RAGAS evaluation.
             </p>
             <p data-lang="vi">
-              Thu thập, làm sạch và kiểm định 8.601 cặp Q&amp;A thuộc 6 nhóm chủ đề (thực đơn, món ăn, sự cố, tình huống thực tế, câu hỏi chung, khác) và tham gia đánh giá chatbot bằng ROUGE, BERTScore, RAGAS.
+              Công bố tại hội nghị IEEE RIVF 2025 (trang 810–815). Xây dựng và kiểm định chéo 8.601 cặp Q&amp;A tiếng Việt thuộc 6 chủ đề, kết hợp LLaMA 3.2-1B-Instruct fine-tune LoRA, truy hồi lai Qdrant + BM25 và đánh giá ROUGE / BERTScore / RAGAS.
             </p>
             <div class="pill-row">
-              <span class="tag">Python</span>
-              <span class="tag">Data Validation</span>
+              <span class="tag">LLaMA 3.2-1B</span>
+              <span class="tag">Qdrant &amp; BM25</span>
               <span class="tag">ROUGE</span>
               <span class="tag">BERTScore</span>
               <span class="tag">RAGAS</span>
             </div>
+          </div>
+          <div class="project-links">
+            <a class="btn subtle" href="rivf25.html">
+              <span data-lang="en">Read research case study →</span>
+              <span data-lang="vi">Xem chi tiết nghiên cứu →</span>
+            </a>
           </div>
         </article>
 
@@ -703,10 +709,8 @@
         <strong>Bùi Yến Nhi</strong> · <span>Data Portfolio</span>
       </div>
       <div class="footer-links">
-        <a href="vidimi.html">
-          <span data-lang="en">Vidimi Case Study</span>
-          <span data-lang="vi">Case Study Vidimi</span>
-        </a>
+        <a href="vidimi.html">Vidimi</a>
+        <a href="rivf25.html">RIVF 2025</a>
         <a href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
         <a href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">GitHub ↗</a>
         <span>© 2026</span>

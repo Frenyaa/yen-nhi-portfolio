@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RIVF 2025 research case study by Bùi Yến Nhi — Developing a RAG-Based LLaMA Chatbot for Restaurant Customer Service (8,601 Q&A samples, ROUGE, BERTScore, RAGAS).">
+  <title data-title-en="RIVF 2025 Research Case Study — Yến Nhi | Data Portfolio" data-title-vi="Case Study Nghiên Cứu RIVF 2025 — Yến Nhi | Data Portfolio">RIVF 2025 Research Case Study — Yến Nhi | Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">
+        <span>YẾN NHI<span class="brand-dot">.</span></span>
+        <span class="brand-sub">Data Portfolio</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Research case study navigation">
+          <a href="index.html">
+            <span data-lang="en">← Portfolio</span>
+            <span data-lang="vi">← Trang chính</span>
+          </a>
+          <a href="#overview">
+            <span data-lang="en">Overview</span>
+            <span data-lang="vi">Tổng quan</span>
+          </a>
+          <a href="#dataset">
+            <span data-lang="en">Dataset</span>
+            <span data-lang="vi">Dữ liệu</span>
+          </a>
+          <a href="#architecture">
+            <span data-lang="en">RAG &amp; Model</span>
+            <span data-lang="vi">RAG &amp; Mô hình</span>
+          </a>
+          <a href="#results">
+            <span data-lang="en">Results</span>
+            <span data-lang="vi">Kết quả</span>
+          </a>
+        </nav>
+
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language">VI / EN</button>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html"><span data-lang="en">← Back to Portfolio</span><span data-lang="vi">← Quay lại Portfolio</span></a>
+    <a href="#overview"><span data-lang="en">Overview</span><span data-lang="vi">Tổng quan</span></a>
+    <a href="#dataset"><span data-lang="en">Dataset</span><span data-lang="vi">Dữ liệu</span></a>
+    <a href="#architecture"><span data-lang="en">RAG &amp; Model</span><span data-lang="vi">RAG &amp; Mô hình</span></a>
+    <a href="#results"><span data-lang="en">Results</span><span data-lang="vi">Kết quả</span></a>
+  </div>
+
+  <main class="wrap">
+    <header class="case-hero">
+      <div>
+        <div class="eyebrow" data-lang="en">Published IEEE Conference Paper · RIVF 2025</div>
+        <div class="eyebrow" data-lang="vi">Bài báo Hội nghị Quốc tế IEEE · RIVF 2025</div>
+
+        <h1 data-lang="en">RAG-Based LLaMA Chatbot for <em>Restaurant Service.</em></h1>
+        <h1 data-lang="vi">Chatbot RAG với LLaMA cho <em>Chăm sóc Khách hàng Nhà hàng.</em></h1>
+
+        <p class="lead" data-lang="en">
+          Co-authored peer-reviewed paper presented at the 2025 RIVF International Conference on Computing and Communication Technologies (pp. 810–815). Built on 8,601 Vietnamese Q&amp;A pairs, LoRA fine-tuning of LLaMA 3.2-1B-Instruct, hybrid Qdrant + BM25 retrieval, and ROUGE / BERTScore / RAGAS evaluation.
+        </p>
+        <p class="lead" data-lang="vi">
+          Bài báo đồng tác giả công bố tại Hội nghị Quốc tế IEEE RIVF 2025 (trang 810–815). Dự án xây dựng bộ dữ liệu 8.601 cặp hỏi đáp tiếng Việt, fine-tune LLaMA 3.2-1B-Instruct bằng LoRA, kết hợp truy hồi lai Qdrant + BM25 và đánh giá qua ROUGE, BERTScore, RAGAS.
+        </p>
+
+        <div class="pill-row" style="margin-top: 24px;">
+          <span class="pill accent">IEEE RIVF 2025</span>
+          <span class="pill">4th Co-Author · Nhi Yen Bui</span>
+          <span class="pill">Data Analysis Research Assistant</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#results">
+            <span data-lang="en">View evaluation results</span>
+            <span data-lang="vi">Xem kết quả đánh giá</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="btn" href="index.html#projects">
+            <span data-lang="en">← All Projects</span>
+            <span data-lang="vi">← Tất cả dự án</span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Publication summary">
+        <div class="hero-card-label" data-lang="en">PUBLICATION / METADATA</div>
+        <div class="hero-card-label" data-lang="vi">THÔNG TIN CÔNG BỐ</div>
+        <h2>Developing a RAG-Based LLaMA Chatbot for Restaurant Customer Service</h2>
+        <div class="focus-list">
+          <div class="focus-item">
+            <div>
+              <strong data-lang="en">Authors</strong>
+              <strong data-lang="vi">Nhóm tác giả</strong>
+              <span>Viet Thanh Huynh, Trung Thanh Ho, Nguyet Minh Nguyen, <strong>Nhi Yen Bui</strong>, Nhan Hoai Dao, Quyen To Nguyen, Hung Thanh Ngo</span>
+            </div>
+            <span class="focus-idx">4th</span>
+          </div>
+          <div class="focus-item">
+            <div>
+              <strong data-lang="en">Venue &amp; Case Study</strong>
+              <strong data-lang="vi">Hội nghị &amp; Bối cảnh</strong>
+              <span>2025 RIVF (IEEE) · Kimochi Sushi Restaurant</span>
+            </div>
+            <span class="focus-idx">2025</span>
+          </div>
+          <div class="focus-item">
+            <div>
+              <strong data-lang="en">My Core Role</strong>
+              <strong data-lang="vi">Đóng góp chính</strong>
+              <span data-lang="en">Data collection, cleaning, 8,601-sample structuring, validation &amp; evaluation</span>
+              <span data-lang="vi">Thu thập, làm sạch, cấu trúc 8.601 mẫu, kiểm định &amp; đánh giá mô hình</span>
+            </div>
+            <span class="focus-idx">DA</span>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <section class="section" id="overview">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">01 / Overview &amp; My Role</div>
+          <div class="kicker" data-lang="vi">01 / Tổng quan &amp; Vai trò</div>
+          <h2 data-lang="en">Research problem &amp; contribution</h2>
+          <h2 data-lang="vi">Bài toán nghiên cứu &amp; đóng góp cá nhân</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          F&amp;B customer service requires accurate answers on prices, ingredients, dietary preferences, and service incidents without hallucinations.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Chăm sóc khách hàng ngành F&amp;B đòi hỏi trả lời chính xác về giá, thành phần món, khuyến nghị và sự cố dịch vụ mà không bịa thông tin.
+        </p>
+      </div>
+
+      <div class="role-grid">
+        <article class="role-card">
+          <div class="idx">01 — DATA COLLECTION &amp; CURATION</div>
+          <h3 data-lang="en">Domain Data Structuring</h3>
+          <h3 data-lang="vi">Thu thập &amp; Cấu trúc Dữ liệu</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Collected official menu, promotional materials, website/fanpage dialogues, and staff operational notes from Kimochi Sushi.</li>
+            <li data-lang="vi">Thu thập thực đơn, tài liệu quảng bá, hội thoại website/fanpage và tình huống vận hành từ Kimochi Sushi.</li>
+            <li data-lang="en">Organized <strong>8,601 Q&amp;A pairs</strong> across <strong>6 topic categories</strong> in JSON format (<code>Domain</code>, <code>user_query</code>, <code>responses</code>).</li>
+            <li data-lang="vi">Tổ chức <strong>8.601 cặp Q&amp;A</strong> theo <strong>6 nhóm chủ đề</strong> dạng JSON (<code>Domain</code>, <code>user_query</code>, <code>responses</code>).</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="idx">02 — PREPROCESSING &amp; QA</div>
+          <h3 data-lang="en">Validation &amp; Cross-Checking</h3>
+          <h3 data-lang="vi">Tiền xử lý &amp; Kiểm định Chất lượng</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Removed duplicates, corrected spelling/punctuation, and normalized response tone.</li>
+            <li data-lang="vi">Loại bỏ trùng lặp, chỉnh lỗi chính tả/dấu câu và chuẩn hóa văn phong phản hồi.</li>
+            <li data-lang="en">Cross-checked peer-authored pairs to resolve factual errors and phrasing inconsistencies.</li>
+            <li data-lang="vi">Kiểm tra chéo các mẫu trong nhóm để sửa sai sót thông tin và điểm chưa nhất quán.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="idx">03 — MODEL &amp; RAG EVALUATION</div>
+          <h3 data-lang="en">ROUGE, BERTScore &amp; RAGAS</h3>
+          <h3 data-lang="vi">Đánh giá Mô hình &amp; Hệ thống RAG</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Contributed to benchmarking baseline vs. fine-tuned &amp; quantized LLaMA 3.2-1B-Instruct models on 791 test pairs.</li>
+            <li data-lang="vi">Tham gia đánh giá đối chiếu bản gốc, bản fine-tune và bản lượng tử hóa LLaMA 3.2-1B-Instruct trên 791 mẫu kiểm thử.</li>
+            <li data-lang="en">Evaluated end-to-end RAG output quality across Faithfulness, Relevancy, Correctness, and Semantic Similarity.</li>
+            <li data-lang="vi">Đánh giá chất lượng hệ thống RAG qua Faithfulness, Answer Relevancy, Correctness và Semantic Similarity.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="dataset">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">02 / Dataset Engineering</div>
+          <div class="kicker" data-lang="vi">02 / Xây dựng Dữ liệu</div>
+          <h2 data-lang="en">8,601-sample Vietnamese Q&amp;A corpus</h2>
+          <h2 data-lang="vi">Bộ dữ liệu 8.601 mẫu hỏi đáp tiếng Việt</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Split into 7,810 training samples and 791 test samples, built through a 4-stage curation and cross-checking pipeline.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Chia thành 7.810 mẫu huấn luyện và 791 mẫu kiểm thử, xây dựng theo quy trình 4 bước và kiểm định chéo.
+        </p>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric-card">
+          <strong>8,601</strong>
+          <span data-lang="en">Total Q&amp;A pairs (7,810 train / 791 test)</span>
+          <span data-lang="vi">Tổng cặp Q&amp;A (7.810 train / 791 test)</span>
+        </div>
+        <div class="metric-card">
+          <strong>6</strong>
+          <span data-lang="en">Topic categories across restaurant operations</span>
+          <span data-lang="vi">Nhóm chủ đề vận hành &amp; dịch vụ nhà hàng</span>
+        </div>
+        <div class="metric-card">
+          <strong>10 words</strong>
+          <span data-lang="en">Avg question length (range 2–36 words)</span>
+          <span data-lang="vi">Độ dài câu hỏi TB (từ 2–36 từ)</span>
+        </div>
+        <div class="metric-card">
+          <strong>34 words</strong>
+          <span data-lang="en">Avg answer length (range 3–122 words)</span>
+          <span data-lang="vi">Độ dài câu trả lời TB (từ 3–122 từ)</span>
+        </div>
+      </div>
+
+      <div class="workflow">
+        <div class="step">
+          <small>STEP 01</small>
+          <h4 data-lang="en">Manual Drafting</h4>
+          <h4 data-lang="vi">Soạn thảo thủ công</h4>
+          <p data-lang="en">Draft Vietnamese Q&amp;A pairs directly from verified restaurant sources.</p>
+          <p data-lang="vi">Tạo cặp hỏi đáp tiếng Việt từ dữ liệu thực tế của nhà hàng.</p>
+        </div>
+        <div class="step">
+          <small>STEP 02</small>
+          <h4 data-lang="en">Prompt Variation</h4>
+          <h4 data-lang="vi">Đa dạng hóa câu hỏi</h4>
+          <p data-lang="en">Expand tone and phrasing with prompt engineering, then manually review suitability.</p>
+          <p data-lang="vi">Mở rộng cách diễn đạt bằng prompt engineering và rà soát thủ công.</p>
+        </div>
+        <div class="step">
+          <small>STEP 03</small>
+          <h4 data-lang="en">Normalization</h4>
+          <h4 data-lang="vi">Chuẩn hóa &amp; Làm sạch</h4>
+          <p data-lang="en">Deduplicate records and fix spelling, punctuation, and formatting issues.</p>
+          <p data-lang="vi">Loại trùng lặp, sửa lỗi chính tả, dấu câu và chuẩn hóa định dạng.</p>
+        </div>
+        <div class="step ml">
+          <small>STEP 04</small>
+          <h4 data-lang="en">Cross-Checking</h4>
+          <h4 data-lang="vi">Kiểm tra chéo</h4>
+          <p data-lang="en">Peer-review across team members to ensure factual accuracy and consistency.</p>
+          <p data-lang="vi">Các thành viên đối soát chéo lẫn nhau để đảm bảo chính xác và nhất quán.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-lang="en">Category (Table I)</th>
+              <th data-lang="vi">Nhóm chủ đề (Bảng I)</th>
+              <th data-lang="en">Questions</th>
+              <th data-lang="vi">Số lượng mẫu</th>
+              <th data-lang="en">Coverage Focus</th>
+              <th data-lang="vi">Nội dung chính</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>General problem</td>
+              <td><strong>6,244</strong></td>
+              <td data-lang="en">Payments, reservations, hours, promotions, policies</td>
+              <td data-lang="vi">Thanh toán, đặt bàn, giờ mở cửa, ưu đãi, chính sách</td>
+            </tr>
+            <tr>
+              <td>Menu</td>
+              <td><strong>1,083</strong></td>
+              <td data-lang="en">Prices, flavors, recommendations, ingredients</td>
+              <td data-lang="vi">Giá món, hương vị, gợi ý chọn món, thành phần</td>
+            </tr>
+            <tr>
+              <td>Dish</td>
+              <td><strong>567</strong></td>
+              <td data-lang="en">Detailed consultation on individual dishes &amp; drinks</td>
+              <td data-lang="vi">Tư vấn chi tiết từng món ăn, đồ uống, tráng miệng</td>
+            </tr>
+            <tr>
+              <td>Practical Scenarios</td>
+              <td><strong>496</strong></td>
+              <td data-lang="en">Family dining, group size, mealtimes, usage contexts</td>
+              <td data-lang="vi">Bối cảnh thực tế: đi gia đình, nhóm đông, khung giờ</td>
+            </tr>
+            <tr>
+              <td>Incident</td>
+              <td><strong>117</strong></td>
+              <td data-lang="en">Service delays, order mistakes, complaint handling</td>
+              <td data-lang="vi">Xử lý chậm món, nhầm món, phản hồi sự cố dịch vụ</td>
+            </tr>
+            <tr>
+              <td>Others</td>
+              <td><strong>94</strong></td>
+              <td data-lang="en">General inquiries across miscellaneous contexts</td>
+              <td data-lang="vi">Các câu hỏi chung ngoài 5 nhóm trên</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="architecture">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">03 / System Architecture</div>
+          <div class="kicker" data-lang="vi">03 / Kiến trúc Hệ thống</div>
+          <h2 data-lang="en">Fine-tuned LLaMA 3.2-1B &amp; Hybrid RAG</h2>
+          <h2 data-lang="vi">LLaMA 3.2-1B Fine-tune &amp; Hybrid RAG</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Combining domain adaptation via LoRA with Qdrant semantic search, BM25 lexical search, and multilingual reranking.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Kết hợp thích ứng miền qua LoRA với tìm kiếm ngữ nghĩa Qdrant, từ khóa BM25 và bộ xếp hạng lại đa ngôn ngữ.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <div class="number-badge">01</div>
+          <h3 data-lang="en">LoRA Fine-tuning &amp; Quantization</h3>
+          <h3 data-lang="vi">Fine-tune LoRA &amp; Lượng tử hóa</h3>
+          <p data-lang="en">
+            Fine-tuned <strong>LLaMA 3.2-1B-Instruct</strong> using LoRA (AdamW, lr <code>1e-5</code>, batch size 4, 3 epochs, FP16) and evaluated both INT8 and INT4 quantized variants for resource-constrained deployment.
+          </p>
+          <p data-lang="vi">
+            Fine-tune mô hình <strong>LLaMA 3.2-1B-Instruct</strong> bằng LoRA (AdamW, lr <code>1e-5</code>, batch size 4, 3 epoch, FP16) và đối chiếu các phiên bản lượng tử hóa INT8, INT4 cho triển khai tiết kiệm tài nguyên.
+          </p>
+        </article>
+
+        <article class="panel">
+          <div class="number-badge">02</div>
+          <h3 data-lang="en">Hybrid Retrieval (Qdrant + BM25)</h3>
+          <h3 data-lang="vi">Truy hồi lai (Qdrant + BM25)</h3>
+          <p data-lang="en">
+            Indexed 1,000+ structured markdown chunks. Selected <code>Alibaba-NLP/gte-multilingual-base</code> (Recall@10 = 0.9008, MAP@10 = 0.8331) over bge-m3 and mpnet-v2, merged Qdrant and BM25 with <code>α = 0.6</code>, and reranked top 10 to 5 contexts with <code>gte-multilingual-reranker-base</code>.
+          </p>
+          <p data-lang="vi">
+            Lập chỉ mục hơn 1.000 chunk markdown có cấu trúc. Chọn <code>Alibaba-NLP/gte-multilingual-base</code> (Recall@10 = 0.9008, MAP@10 = 0.8331), kết hợp điểm Qdrant và BM25 với trọng số <code>α = 0.6</code> và rerank top 10 lấy 5 ngữ cảnh tốt nhất bằng <code>gte-multilingual-reranker-base</code>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">04 / Experimental Results</div>
+          <div class="kicker" data-lang="vi">04 / Kết quả Thực nghiệm</div>
+          <h2 data-lang="en">Published benchmarks (791 test queries)</h2>
+          <h2 data-lang="vi">Kết quả công bố (791 câu hỏi kiểm thử)</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Metrics reported in Tables V &amp; VI of the published IEEE RIVF 2025 paper.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Các chỉ số được ghi nhận tại Bảng V và Bảng VI trong bài báo IEEE RIVF 2025.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Model (F1-Score)</th>
+                <th>ROUGE-1</th>
+                <th>ROUGE-L</th>
+                <th>BERTScore</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>LM-1B (Baseline)</td>
+                <td>0.5095</td>
+                <td>0.3009</td>
+                <td>0.6818</td>
+              </tr>
+              <tr class="highlight">
+                <td>LM-1B-FT (Fine-tuned)</td>
+                <td>0.5911</td>
+                <td>0.3624</td>
+                <td>0.7412</td>
+              </tr>
+              <tr>
+                <td>LM-1B-FT-8b (INT8)</td>
+                <td>0.5916</td>
+                <td>0.3626</td>
+                <td>0.7394</td>
+              </tr>
+              <tr>
+                <td>LM-1B-FT-4b (INT4)</td>
+                <td>0.5633</td>
+                <td>0.3367</td>
+                <td>0.7259</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>RAG System (RAGAS)</th>
+                <th>Faithfulness</th>
+                <th>Relevancy</th>
+                <th>Correctness</th>
+                <th>Similarity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>LM-1B (Baseline)</td>
+                <td>0.6716</td>
+                <td>0.7139</td>
+                <td>0.7050</td>
+                <td>0.6904</td>
+              </tr>
+              <tr class="highlight">
+                <td>LM-1B-FT (Fine-tuned)</td>
+                <td>0.7369</td>
+                <td>0.7836</td>
+                <td>0.7250</td>
+                <td>0.7978</td>
+              </tr>
+              <tr>
+                <td>LM-1B-FT-8b (INT8)</td>
+                <td>0.7335</td>
+                <td>0.7886</td>
+                <td>0.7162</td>
+                <td>0.7887</td>
+              </tr>
+              <tr>
+                <td>LM-1B-FT-4b (INT4)</td>
+                <td>0.7176</td>
+                <td>0.7712</td>
+                <td>0.7020</td>
+                <td>0.7621</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="hero-actions" style="margin-top: 28px;">
+        <a class="btn primary" href="index.html#projects">
+          <span data-lang="en">← Back to Projects</span>
+          <span data-lang="vi">← Quay lại Danh sách Dự án</span>
+        </a>
+        <a class="btn" href="index.html#contact">
+          <span data-lang="en">Contact Yến Nhi</span>
+          <span data-lang="vi">Liên hệ Yến Nhi</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Bùi Yến Nhi</strong> · <span>Data Portfolio</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="en">Home</span>
+          <span data-lang="vi">Trang chủ</span>
+        </a>
+        <a href="vidimi.html">Vidimi Case Study</a>
+        <a href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <span>© 2026</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
