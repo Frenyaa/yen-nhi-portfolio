@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vidimi case study by Yến Nhi — product data preprocessing, data labeling, classification, and PhoBERT/ML exploration.">
+  <title data-title-en="Vidimi Case Study — Yến Nhi | Data Portfolio" data-title-vi="Case Study Vidimi — Yến Nhi | Data Portfolio">Vidimi Case Study — Yến Nhi | Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">
+        <span>YẾN NHI<span class="brand-dot">.</span></span>
+        <span class="brand-sub">Data Portfolio</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Case study navigation">
+          <a href="index.html">
+            <span data-lang="en">← Portfolio</span>
+            <span data-lang="vi">← Trang chính</span>
+          </a>
+          <a href="#overview">
+            <span data-lang="en">Overview</span>
+            <span data-lang="vi">Tổng quan</span>
+          </a>
+          <a href="#process">
+            <span data-lang="en">Process</span>
+            <span data-lang="vi">Quy trình</span>
+          </a>
+          <a href="#contribution">
+            <span data-lang="en">My Role</span>
+            <span data-lang="vi">Vai trò</span>
+          </a>
+          <a href="#reflection">
+            <span data-lang="en">Reflection</span>
+            <span data-lang="vi">Bài học</span>
+          </a>
+        </nav>
+
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language">VI / EN</button>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="index.html"><span data-lang="en">← Back to Portfolio</span><span data-lang="vi">← Quay lại Portfolio</span></a>
+    <a href="#overview"><span data-lang="en">Overview</span><span data-lang="vi">Tổng quan</span></a>
+    <a href="#process"><span data-lang="en">Process</span><span data-lang="vi">Quy trình</span></a>
+    <a href="#contribution"><span data-lang="en">My Role</span><span data-lang="vi">Vai trò</span></a>
+    <a href="#reflection"><span data-lang="en">Reflection</span><span data-lang="vi">Bài học</span></a>
+  </div>
+
+  <main class="wrap">
+    <header class="case-hero">
+      <div>
+        <div class="eyebrow" data-lang="en">Featured Case Study · Product Data Classification</div>
+        <div class="eyebrow" data-lang="vi">Case Study Tiêu Biểu · Phân Loại Dữ Liệu Sản Phẩm</div>
+
+        <h1 data-lang="en">Making product data <em>more structured.</em></h1>
+        <h1 data-lang="vi">Chuẩn hóa dữ liệu sản phẩm <em>một cách nhất quán.</em></h1>
+
+        <p class="lead" data-lang="en">
+          A hands-on internship case study at Vidimi in product data preprocessing, data labeling, and classification — with additional team exploration of NLP and PhoBERT for Vietnamese text.
+        </p>
+        <p class="lead" data-lang="vi">
+          Trải nghiệm thực tế tại Vidimi về tiền xử lý, gán nhãn và phân loại dữ liệu sản phẩm — đồng thời tham gia cùng nhóm tìm hiểu NLP và PhoBERT cho văn bản tiếng Việt.
+        </p>
+
+        <div class="pill-row" style="margin-top: 24px;">
+          <span class="pill accent">VIDIMI</span>
+          <span class="pill">Data Classification Intern</span>
+          <span class="pill">Sep — Dec 2026</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#contribution">
+            <span data-lang="en">Explore my contribution</span>
+            <span data-lang="vi">Xem đóng góp của tôi</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="btn" href="index.html#projects">
+            <span data-lang="en">← All Projects</span>
+            <span data-lang="vi">← Tất cả dự án</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="viz-card" aria-label="Abstract data workflow visualization">
+        <div class="hero-card-label">DATA WORKFLOW / 01</div>
+        <div class="viz-title" data-lang="en">From raw records<br>to structured labels.</div>
+        <div class="viz-title" data-lang="vi">Từ bản ghi thô<br>đến nhãn chuẩn hóa.</div>
+        <div class="bars">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+        <div class="viz-foot">
+          <span data-lang="en">Raw data</span>
+          <span data-lang="vi">Dữ liệu thô</span>
+          <span data-lang="en">Preprocessing &amp; Labeling</span>
+          <span data-lang="vi">Tiền xử lý &amp; Gán nhãn</span>
+          <span data-lang="en">Classification</span>
+          <span data-lang="vi">Phân loại</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="overview">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">01 / Overview</div>
+          <div class="kicker" data-lang="vi">01 / Tổng quan</div>
+          <h2 data-lang="en">The project context</h2>
+          <h2 data-lang="vi">Bối cảnh dự án</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Product classification depends on clear input data and consistent labels. My work focused on preparing and organizing product information for classification workflows.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Bài toán phân loại sản phẩm cần dữ liệu đầu vào rõ ràng và nhãn nhất quán. Công việc của tôi tập trung vào chuẩn bị và tổ chức thông tin sản phẩm cho quy trình phân loại.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <article class="panel">
+          <div class="number-badge">01</div>
+          <h3 data-lang="en">The challenge</h3>
+          <h3 data-lang="vi">Thách thức</h3>
+          <p data-lang="en">
+            Product records can contain inconsistent text, incomplete information, or ambiguous entries that make categorization unreliable without prior cleanup and clear rules.
+          </p>
+          <p data-lang="vi">
+            Dữ liệu sản phẩm thực tế thường chứa văn bản chưa đồng nhất, thông tin thiếu hoặc các trường hợp giao thoa khó xác định nhóm phân loại nếu chưa được làm sạch và rà soát kỹ.
+          </p>
+        </article>
+
+        <article class="panel">
+          <div class="number-badge">02</div>
+          <h3 data-lang="en">My focus</h3>
+          <h3 data-lang="vi">Trọng tâm của tôi</h3>
+          <p data-lang="en">
+            Improve data readiness through systematic preprocessing and labeling, then contribute to classification workflows and team ML exploration.
+          </p>
+          <p data-lang="vi">
+            Cải thiện mức độ sẵn sàng của dữ liệu thông qua tiền xử lý và gán nhãn nhất quán, sau đó tham gia thực hiện phân loại và tìm hiểu hướng Machine Learning cùng nhóm.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">02 / Workflow</div>
+          <div class="kicker" data-lang="vi">02 / Quy trình</div>
+          <h2 data-lang="en">How the work connects</h2>
+          <h2 data-lang="vi">Các bước triển khai</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          A clear view of the workflow stages I worked on directly and the team's PhoBERT / ML exploration.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Tổng quan các giai đoạn công việc tôi trực tiếp tham gia và hướng tìm hiểu PhoBERT / Machine Learning của nhóm.
+        </p>
+      </div>
+
+      <div class="workflow">
+        <div class="step">
+          <small>STEP 01</small>
+          <h4>Data Preprocessing</h4>
+          <p data-lang="en">Clean, review, and standardize product records before classification.</p>
+          <p data-lang="vi">Làm sạch, rà soát và chuẩn hóa dữ liệu sản phẩm trước khi phân loại.</p>
+        </div>
+        <div class="step">
+          <small>STEP 02</small>
+          <h4>Data Labeling</h4>
+          <p data-lang="en">Review product information and assign labels using project guidelines.</p>
+          <p data-lang="vi">Rà soát thông tin sản phẩm và gán nhãn theo hướng dẫn của dự án.</p>
+        </div>
+        <div class="step">
+          <small>STEP 03</small>
+          <h4>Classification</h4>
+          <p data-lang="en">Work on classification tasks and rule-based approaches.</p>
+          <p data-lang="vi">Thực hiện các công việc phân loại và phương pháp dựa trên quy tắc.</p>
+        </div>
+        <div class="step ml">
+          <small>TEAM EXPLORATION</small>
+          <h4>PhoBERT / ML</h4>
+          <p data-lang="en">Participate in exploring NLP and Machine Learning for Vietnamese text.</p>
+          <p data-lang="vi">Tham gia tìm hiểu NLP và Machine Learning cho văn bản tiếng Việt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contribution">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">03 / My contribution</div>
+          <div class="kicker" data-lang="vi">03 / Đóng góp cá nhân</div>
+          <h2 data-lang="en">What I was responsible for</h2>
+          <h2 data-lang="vi">Phạm vi công việc của tôi</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          The distinction between direct responsibilities and team-wide exploration is kept explicit.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Tôi phân tách rõ phần việc trực tiếp phụ trách và phần hoạt động tìm hiểu chung có sự tham gia của nhóm.
+        </p>
+      </div>
+
+      <div class="role-grid">
+        <article class="role-card">
+          <div class="idx">01 — DIRECT RESPONSIBILITY</div>
+          <h3>Data Preprocessing</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Prepared and cleaned product data.</li>
+            <li data-lang="vi">Chuẩn bị và làm sạch dữ liệu sản phẩm.</li>
+            <li data-lang="en">Reviewed inconsistencies in input records.</li>
+            <li data-lang="vi">Rà soát điểm chưa nhất quán trong dữ liệu đầu vào.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="idx">02 — DIRECT RESPONSIBILITY</div>
+          <h3>Data Labeling</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Reviewed product information and assigned labels.</li>
+            <li data-lang="vi">Rà soát thông tin và thực hiện gán nhãn.</li>
+            <li data-lang="en">Flagged unclear cases for further review.</li>
+            <li data-lang="vi">Đánh dấu các trường hợp chưa rõ để rà soát thêm.</li>
+          </ul>
+        </article>
+
+        <article class="role-card">
+          <div class="idx">03 — DIRECT + TEAM WORK</div>
+          <h3>Classification &amp; ML</h3>
+          <ul class="clean-list">
+            <li data-lang="en">Worked on classification-related tasks and rule-based logic.</li>
+            <li data-lang="vi">Thực hiện các công việc liên quan đến phân loại và quy tắc.</li>
+            <li data-lang="en">Participated in PhoBERT / ML exploration for Vietnamese text.</li>
+            <li data-lang="vi">Tham gia tìm hiểu PhoBERT / Machine Learning cho tiếng Việt.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="scope-note" style="margin-top: 20px;">
+        <strong data-lang="en">Scope note:</strong>
+        <strong data-lang="vi">Lưu ý về phạm vi:</strong>
+        <span data-lang="en">The Power BI dashboard was created by another team member. Final model evaluation results were not available, so no performance metrics are claimed.</span>
+        <span data-lang="vi">Dashboard Power BI do thành viên khác thực hiện. Dự án chưa có kết quả đánh giá mô hình cuối cùng, vì vậy tôi không đưa ra các chỉ số hiệu suất.</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">04 / Toolkit</div>
+          <div class="kicker" data-lang="vi">04 / Công cụ</div>
+          <h2 data-lang="en">Tools &amp; concepts</h2>
+          <h2 data-lang="vi">Công cụ &amp; kiến thức</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Technologies and concepts associated with the preprocessing, labeling, classification, and NLP exploration workflow.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Các công nghệ và khái niệm gắn với quy trình tiền xử lý, gán nhãn, phân loại và tìm hiểu NLP của dự án.
+        </p>
+      </div>
+
+      <div class="tag-cloud">
+        <span class="tag">Python</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Data Preprocessing</span>
+        <span class="tag">Data Labeling</span>
+        <span class="tag">NLP</span>
+        <span class="tag">PhoBERT</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">Hugging Face Transformers</span>
+      </div>
+    </section>
+
+    <section class="section" id="reflection">
+      <div class="learning-grid">
+        <div>
+          <div class="kicker" data-lang="en">05 / Reflection</div>
+          <div class="kicker" data-lang="vi">05 / Điều rút ra</div>
+          <h2 style="font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; letter-spacing: -0.04em; margin-top: 8px;" data-lang="en">What I learned</h2>
+          <h2 style="font-size: clamp(28px, 3.6vw, 40px); font-weight: 800; letter-spacing: -0.04em; margin-top: 8px;" data-lang="vi">Bài học kinh nghiệm</h2>
+        </div>
+
+        <div>
+          <blockquote data-lang="en">“A classification model is only as useful as the data and labels behind it.”</blockquote>
+          <blockquote data-lang="vi">“Một mô hình phân loại chỉ thực sự hữu ích khi dữ liệu và nhãn đầu vào đủ chất lượng.”</blockquote>
+          <p data-lang="en">
+            The project strengthened my understanding of the data preparation process behind classification tasks. I learned to pay attention to data consistency, labeling decisions, and the need for careful evaluation before making claims about model performance.
+          </p>
+          <p data-lang="vi">
+            Dự án giúp tôi hiểu sâu hơn về quy trình chuẩn bị dữ liệu cho bài toán phân loại. Tôi học được cách chú ý đến tính nhất quán của dữ liệu, quyết định gán nhãn và sự cần thiết của việc đánh giá cẩn thận trước khi kết luận về hiệu suất mô hình.
+          </p>
+          <div class="hero-actions" style="margin-top: 24px;">
+            <a class="btn primary" href="index.html#projects">
+              <span data-lang="en">← Back to Projects</span>
+              <span data-lang="vi">← Quay lại Danh sách Dự án</span>
+            </a>
+            <a class="btn" href="index.html#contact">
+              <span data-lang="en">Contact Yến Nhi</span>
+              <span data-lang="vi">Liên hệ Yến Nhi</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Yến Nhi</strong> · <span>Data Portfolio</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">
+          <span data-lang="en">Home</span>
+          <span data-lang="vi">Trang chủ</span>
+        </a>
+        <a href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <span>© 2026</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

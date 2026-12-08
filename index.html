@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yến Nhi — Data Portfolio. Data Science student focused on data preprocessing, labeling, classification workflows, Vietnamese NLP (PhoBERT), and automated ML pipelines.">
+  <title data-title-en="Yến Nhi — Data Portfolio" data-title-vi="Yến Nhi — Data Portfolio">Yến Nhi — Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home">
+        <span>YẾN NHI<span class="brand-dot">.</span></span>
+        <span class="brand-sub">Data Portfolio</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#home" data-nav="home">
+            <span data-lang="en">Home</span>
+            <span data-lang="vi">Trang chủ</span>
+          </a>
+          <a href="#about" data-nav="about">
+            <span data-lang="en">About</span>
+            <span data-lang="vi">Giới thiệu</span>
+          </a>
+          <a href="#experience" data-nav="experience">
+            <span data-lang="en">Experience</span>
+            <span data-lang="vi">Kinh nghiệm</span>
+          </a>
+          <a href="#projects" data-nav="projects">
+            <span data-lang="en">Projects</span>
+            <span data-lang="vi">Dự án</span>
+          </a>
+          <a href="#skills" data-nav="skills">
+            <span data-lang="en">Skills</span>
+            <span data-lang="vi">Kỹ năng</span>
+          </a>
+          <a href="#contact" data-nav="contact">
+            <span data-lang="en">Contact</span>
+            <span data-lang="vi">Liên hệ</span>
+          </a>
+        </nav>
+
+        <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language">VI / EN</button>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#home"><span data-lang="en">Home</span><span data-lang="vi">Trang chủ</span></a>
+    <a href="#about"><span data-lang="en">About</span><span data-lang="vi">Giới thiệu</span></a>
+    <a href="#experience"><span data-lang="en">Experience</span><span data-lang="vi">Kinh nghiệm</span></a>
+    <a href="#projects"><span data-lang="en">Projects</span><span data-lang="vi">Dự án</span></a>
+    <a href="#skills"><span data-lang="en">Skills</span><span data-lang="vi">Kỹ năng</span></a>
+    <a href="#contact"><span data-lang="en">Contact</span><span data-lang="vi">Liên hệ</span></a>
+  </div>
+
+  <main class="wrap">
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow" data-lang="en">Data Science Student · Data &amp; ML Workflows</div>
+        <div class="eyebrow" data-lang="vi">Sinh viên Khoa học Dữ liệu · Quy trình Dữ liệu &amp; ML</div>
+
+        <h1 data-lang="en">Building reliable data foundations for <em>practical ML.</em></h1>
+        <h1 data-lang="vi">Xây dựng nền tảng dữ liệu sạch cho <em>Machine Learning thực tiễn.</em></h1>
+
+        <p class="lead" data-lang="en">
+          I'm Bùi Yến Nhi — focused on data preprocessing, structured labeling, classification workflows, Vietnamese NLP exploration (PhoBERT), and automated retraining pipelines.
+        </p>
+        <p class="lead" data-lang="vi">
+          Mình là Bùi Yến Nhi — tập trung vào tiền xử lý dữ liệu, gán nhãn nhất quán, quy trình phân loại, tìm hiểu NLP tiếng Việt (PhoBERT) và hệ thống retraining tự động.
+        </p>
+
+        <div class="pill-row" style="margin-top: 22px;">
+          <span class="pill accent">Data Preprocessing</span>
+          <span class="pill">Data Labeling</span>
+          <span class="pill">Classification &amp; NLP</span>
+          <span class="pill">ML Pipelines</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">
+            <span data-lang="en">View Vidimi Case Study</span>
+            <span data-lang="vi">Xem Case Study Vidimi</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a class="btn" href="#contact">
+            <span data-lang="en">Get in touch</span>
+            <span data-lang="vi">Liên hệ</span>
+          </a>
+          <a class="btn" href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Core focus overview">
+        <div class="hero-card-label" data-lang="en">CURRENT FOCUS / 04 AREAS</div>
+        <div class="hero-card-label" data-lang="vi">TRỌNG TÂM / 04 MẢNG CHÍNH</div>
+        <h2 data-lang="en">From raw records to trustworthy models.</h2>
+        <h2 data-lang="vi">Từ dữ liệu thô đến quy trình mô hình đáng tin cậy.</h2>
+
+        <div class="focus-list">
+          <div class="focus-item">
+            <div>
+              <strong>Data Preprocessing</strong>
+              <span data-lang="en">Cleaning, auditing, and standardizing raw records</span>
+              <span data-lang="vi">Làm sạch, rà soát và chuẩn hóa dữ liệu thô</span>
+            </div>
+            <span class="focus-idx">01</span>
+          </div>
+          <div class="focus-item">
+            <div>
+              <strong>Data Labeling &amp; QA</strong>
+              <span data-lang="en">Consistent taxonomy rules &amp; edge-case flagging</span>
+              <span data-lang="vi">Gán nhãn theo quy chuẩn &amp; đánh dấu ca khó</span>
+            </div>
+            <span class="focus-idx">02</span>
+          </div>
+          <div class="focus-item">
+            <div>
+              <strong>Classification &amp; PhoBERT</strong>
+              <span data-lang="en">Rule-based categorization &amp; Vietnamese NLP exploration</span>
+              <span data-lang="vi">Phân loại theo quy tắc &amp; tìm hiểu NLP tiếng Việt</span>
+            </div>
+            <span class="focus-idx">03</span>
+          </div>
+          <div class="focus-item">
+            <div>
+              <strong>Automated Retraining</strong>
+              <span data-lang="en">Drift-triggered retraining &amp; end-to-end pipeline testing</span>
+              <span data-lang="vi">Tích hợp retraining theo drift &amp; kiểm thử E2E</span>
+            </div>
+            <span class="focus-idx">04</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">01 / About</div>
+          <div class="kicker" data-lang="vi">01 / Giới thiệu</div>
+          <h2 data-lang="en">Clarity before complexity</h2>
+          <h2 data-lang="vi">Rõ ràng từ dữ liệu gốc</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Good models depend on disciplined data preparation, clear ownership, and honest evaluation.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Mô hình hiệu quả bắt đầu từ khâu chuẩn bị dữ liệu cẩn thận, phạm vi trách nhiệm rõ ràng và đánh giá trung thực.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="panel">
+          <h3 data-lang="en">Who I am</h3>
+          <h3 data-lang="vi">Về bản thân</h3>
+          <p data-lang="en">
+            I am a Data Science student interested in how raw, messy real-world data becomes structured, usable input for classification and machine learning systems.
+          </p>
+          <p data-lang="vi">
+            Mình là sinh viên ngành Khoa học Dữ liệu, quan tâm đến cách biến dữ liệu thô chưa đồng nhất trong thực tế thành đầu vào chuẩn xác cho các bài toán phân loại và Machine Learning.
+          </p>
+          <p data-lang="en">
+            Through my internship at Vidimi and collaborative pipeline engineering work, I have learned to separate what I directly built from team-level work, document edge cases clearly, and avoid claiming metrics without verified evaluation.
+          </p>
+          <p data-lang="vi">
+            Qua kỳ thực tập tại Vidimi và dự án xây dựng pipeline cùng nhóm, mình rèn luyện thói quen phân tách rõ phần việc trực tiếp đảm nhận với phần việc chung của nhóm, ghi nhận rõ các trường hợp biên và chỉ kết luận khi có kiểm chứng thực tế.
+          </p>
+        </article>
+
+        <aside class="panel">
+          <h3 data-lang="en">Quick Profile</h3>
+          <h3 data-lang="vi">Thông tin nhanh</h3>
+          <ul class="fact-list">
+            <li>
+              <span class="fact-label" data-lang="en">Name</span>
+              <span class="fact-label" data-lang="vi">Họ tên</span>
+              <span class="fact-value">Bùi Yến Nhi (Yến Nhi)</span>
+            </li>
+            <li>
+              <span class="fact-label" data-lang="en">Focus Areas</span>
+              <span class="fact-label" data-lang="vi">Định hướng</span>
+              <span class="fact-value" data-lang="en">Data Preparation, NLP, ML Pipelines</span>
+              <span class="fact-value" data-lang="vi">Tiền xử lý dữ liệu, NLP, ML Pipelines</span>
+            </li>
+            <li>
+              <span class="fact-label" data-lang="en">Languages</span>
+              <span class="fact-label" data-lang="vi">Ngôn ngữ</span>
+              <span class="fact-value" data-lang="en">Vietnamese (Native) · English</span>
+              <span class="fact-value" data-lang="vi">Tiếng Việt (Bản ngữ) · Tiếng Anh</span>
+            </li>
+            <li>
+              <span class="fact-label">GitHub &amp; LinkedIn</span>
+              <span class="fact-value">
+                <a href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">@Frenyaa</a> ·
+                <a href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">in/frenyaa</a>
+              </span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">02 / Experience</div>
+          <div class="kicker" data-lang="vi">02 / Kinh nghiệm</div>
+          <h2 data-lang="en">Hands-on data &amp; ML work</h2>
+          <h2 data-lang="vi">Trải nghiệm thực tế</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Practical experience across product data classification and automated ML pipeline engineering.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Kinh nghiệm thực hành từ xử lý và phân loại dữ liệu sản phẩm đến tích hợp quy trình ML tự động.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <article class="exp-card">
+          <div class="exp-meta">
+            <span class="exp-period">Sep — Dec 2026</span>
+            <div class="exp-org">Vidimi</div>
+            <div class="exp-type" data-lang="en">Data Classification Intern</div>
+            <div class="exp-type" data-lang="vi">Thực tập sinh Phân loại Dữ liệu</div>
+          </div>
+          <div class="exp-body">
+            <h3 data-lang="en">Product Data Preparation, Labeling &amp; Classification</h3>
+            <h3 data-lang="vi">Tiền xử lý, Gán nhãn &amp; Phân loại Dữ liệu Sản phẩm</h3>
+            <p data-lang="en">
+              Focused on turning inconsistent raw product records into structured, label-consistent inputs for classification workflows, while collaborating with the team on Vietnamese NLP exploration.
+            </p>
+            <p data-lang="vi">
+              Tập trung chuyển đổi dữ liệu sản phẩm thô còn thiếu nhất quán thành dữ liệu sạch, đồng bộ nhãn cho quy trình phân loại, đồng thời phối hợp cùng nhóm tìm hiểu hướng NLP tiếng Việt.
+            </p>
+            <ul class="clean-list">
+              <li data-lang="en"><strong>Data Preprocessing:</strong> Cleaned, reviewed, and standardized product records; identified inconsistencies in raw text and fields.</li>
+              <li data-lang="vi"><strong>Data Preprocessing:</strong> Làm sạch, rà soát và chuẩn hóa bản ghi sản phẩm; phát hiện các điểm chưa đồng nhất ở dữ liệu đầu vào.</li>
+              <li data-lang="en"><strong>Data Labeling:</strong> Reviewed product information against project guidelines, assigned labels, and flagged ambiguous cases for team review.</li>
+              <li data-lang="vi"><strong>Data Labeling:</strong> Đối chiếu thông tin sản phẩm theo hướng dẫn dự án, thực hiện gán nhãn và đánh dấu các trường hợp khó để rà soát thêm.</li>
+              <li data-lang="en"><strong>Classification &amp; PhoBERT / ML:</strong> Executed classification and rule-based tasks, and participated in team exploration of PhoBERT / ML for Vietnamese text.</li>
+              <li data-lang="vi"><strong>Classification &amp; PhoBERT / ML:</strong> Thực hiện phân loại và các phương pháp dựa trên quy tắc, đồng thời tham gia cùng nhóm tìm hiểu PhoBERT / ML cho văn bản tiếng Việt.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-meta">
+            <span class="exp-period">2026 — 2027</span>
+            <div class="exp-org">HKDN Group 4</div>
+            <div class="exp-type" data-lang="en">Retraining &amp; Pipeline Contributor</div>
+            <div class="exp-type" data-lang="vi">Thành viên phát triển Pipeline Retraining</div>
+          </div>
+          <div class="exp-body">
+            <h3 data-lang="en">Adaptive Model Updating in Automated Data Pipelines</h3>
+            <h3 data-lang="vi">Hệ thống Cập nhật Mô hình Thích ứng trong Pipeline Tự động</h3>
+            <p data-lang="en">
+              Contributed to the retraining subsystem of a team-built automated ML pipeline that monitors incoming data drift and triggers controlled model updates.
+            </p>
+            <p data-lang="vi">
+              Tham gia phát triển phân hệ retraining trong dự án pipeline ML tự động của nhóm, theo dõi drift dữ liệu đầu vào và kích hoạt cập nhật mô hình có kiểm soát.
+            </p>
+            <ul class="clean-list">
+              <li data-lang="en">Implemented <code>DriftEventDispatcher</code> and <code>RetrainingRequest.from_drift_event</code> integration connecting watchdog drift logs to retraining triggers.</li>
+              <li data-lang="vi">Xây dựng <code>DriftEventDispatcher</code> và <code>RetrainingRequest.from_drift_event</code> để kết nối log drift từ watchdog với luồng kích hoạt retraining.</li>
+              <li data-lang="en">Built and documented Docker Compose end-to-end retraining runner verification and cooldown handling tests.</li>
+              <li data-lang="vi">Xây dựng và ghi nhận kiểm thử end-to-end (E2E) trên Docker Compose cho luồng retraining và cơ chế cooldown.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">03 / Projects</div>
+          <div class="kicker" data-lang="vi">03 / Dự án</div>
+          <h2 data-lang="en">Featured case study &amp; projects</h2>
+          <h2 data-lang="vi">Case study tiêu biểu &amp; dự án</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Detailed breakdown of my work, with clear boundaries between personal ownership and team exploration.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Trình bày chi tiết các dự án đã tham gia, phân định rõ phần việc cá nhân phụ trách và phần việc nhóm.
+        </p>
+      </div>
+
+      <!-- Featured Case Study: Vidimi -->
+      <article class="featured-case">
+        <div class="featured-top">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent" data-lang="en">Featured Case Study</span>
+              <span class="pill accent" data-lang="vi">Case Study Nổi Bật</span>
+              <span class="pill">VIDIMI · Sep — Dec 2026</span>
+            </div>
+            <h3 data-lang="en">Vidimi — Product Data Classification</h3>
+            <h3 data-lang="vi">Vidimi — Phân loại Dữ liệu Sản phẩm</h3>
+            <p class="featured-desc" data-lang="en">
+              A hands-on internship case study centered on making raw product records structured and label-consistent — spanning Data Preprocessing, Data Labeling, Classification, and team exploration of PhoBERT / ML for Vietnamese text.
+            </p>
+            <p class="featured-desc" data-lang="vi">
+              Case study thực tế từ kỳ thực tập tập trung vào chuẩn hóa và đồng bộ dữ liệu sản phẩm — gồm 4 phần chính: Data Preprocessing, Data Labeling, Classification và tìm hiểu PhoBERT / ML cho văn bản tiếng Việt.
+            </p>
+          </div>
+          <a class="btn primary" href="vidimi.html">
+            <span data-lang="en">Read full case study</span>
+            <span data-lang="vi">Xem chi tiết case study</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="workflow">
+          <div class="step">
+            <small data-lang="en">01 · Direct Role</small>
+            <small data-lang="vi">01 · Trực tiếp</small>
+            <h4>Data Preprocessing</h4>
+            <p data-lang="en">Clean, review, and standardize product records; surface inconsistencies before classification.</p>
+            <p data-lang="vi">Làm sạch, rà soát và chuẩn hóa bản ghi sản phẩm trước khi phân loại.</p>
+          </div>
+          <div class="step">
+            <small data-lang="en">02 · Direct Role</small>
+            <small data-lang="vi">02 · Trực tiếp</small>
+            <h4>Data Labeling</h4>
+            <p data-lang="en">Assign labels following project guidelines and flag ambiguous entries for review.</p>
+            <p data-lang="vi">Gán nhãn theo quy chuẩn dự án và đánh dấu các ca chưa rõ để rà soát thêm.</p>
+          </div>
+          <div class="step">
+            <small data-lang="en">03 · Direct + Team</small>
+            <small data-lang="vi">03 · Trực tiếp + Nhóm</small>
+            <h4>Classification</h4>
+            <p data-lang="en">Execute product classification tasks and rule-based categorization workflows.</p>
+            <p data-lang="vi">Thực hiện các tác vụ phân loại sản phẩm và phương pháp dựa trên quy tắc.</p>
+          </div>
+          <div class="step ml">
+            <small data-lang="en">04 · Team Exploration</small>
+            <small data-lang="vi">04 · Tìm hiểu cùng nhóm</small>
+            <h4>PhoBERT / ML</h4>
+            <p data-lang="en">Participate in exploring NLP and Machine Learning for Vietnamese product text.</p>
+            <p data-lang="vi">Tham gia tìm hiểu NLP và Machine Learning cho văn bản sản phẩm tiếng Việt.</p>
+          </div>
+        </div>
+
+        <div class="scope-note">
+          <strong data-lang="en">Scope transparency:</strong>
+          <strong data-lang="vi">Minh bạch phạm vi:</strong>
+          <span data-lang="en">The Power BI dashboard was built by another team member. Final model evaluation results were not available, so no performance metrics are claimed.</span>
+          <span data-lang="vi">Dashboard Power BI do thành viên khác thực hiện. Dự án chưa có kết quả đánh giá mô hình cuối cùng nên portfolio không đưa ra các chỉ số hiệu suất chưa kiểm chứng.</span>
+        </div>
+
+        <div class="featured-foot">
+          <div class="pill-row">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">PhoBERT</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Transformers</span>
+          </div>
+          <a class="btn subtle" href="vidimi.html">
+            <span data-lang="en">Open full breakdown ↗</span>
+            <span data-lang="vi">Mở trang phân tích chi tiết ↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Additional Projects Grid -->
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <div class="pill-row">
+              <span class="pill accent">MLOps / Data Engineering</span>
+              <span class="pill">Team Project · 2026–2027</span>
+            </div>
+            <h3 data-lang="en">Adaptive Model Updating in Automated Data Pipelines</h3>
+            <h3 data-lang="vi">Cập nhật Mô hình Thích ứng trong Pipeline Dữ liệu Tự động</h3>
+            <p data-lang="en">
+              End-to-end pipeline architecture using Redpanda, MinIO, dbt, Drift Detection, MLflow, FastAPI, and Prometheus/Grafana. My contributions focused on drift-event dispatching, retraining request handling, cooldown policies, and Docker Compose E2E verification.
+            </p>
+            <p data-lang="vi">
+              Kiến trúc pipeline hoàn chỉnh với Redpanda, MinIO, dbt, Drift Detection, MLflow, FastAPI và Prometheus/Grafana. Phần đóng góp của mình tập trung vào điều phối sự kiện drift, xử lý yêu cầu retraining, cooldown và kiểm thử E2E bằng Docker Compose.
+            </p>
+            <div class="pill-row">
+              <span class="tag">Python 3.11</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">pytest</span>
+              <span class="tag">MLflow</span>
+              <span class="tag">dbt</span>
+              <span class="tag">FastAPI</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="btn" href="https://github.com/Nhom-4-HKDN-2026-2027/Nhom4-HKDN_2026-2027" target="_blank" rel="noreferrer">
+              <span data-lang="en">Repository on GitHub ↗</span>
+              <span data-lang="vi">Xem mã nguồn GitHub ↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="pill-row">
+              <span class="pill">Portfolio Engineering</span>
+              <span class="pill">EN / VI</span>
+            </div>
+            <h3 data-lang="en">Bilingual Data Portfolio &amp; Case Study System</h3>
+            <h3 data-lang="vi">Hệ thống Portfolio Dữ liệu Song ngữ (EN / VI)</h3>
+            <p data-lang="en">
+              Lightweight static portfolio engineered for GitHub Pages with instant English/Vietnamese switching, responsive mobile navigation, and structured case-study storytelling without heavy frontend dependencies.
+            </p>
+            <p data-lang="vi">
+              Website portfolio tĩnh tối giản triển khai trên GitHub Pages, hỗ trợ chuyển đổi Anh – Việt tức thì, giao diện responsive trên điện thoại/máy tính và cấu trúc trình bày case study rõ ràng.
+            </p>
+            <div class="pill-row">
+              <span class="tag">HTML5</span>
+              <span class="tag">Modern CSS</span>
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="btn" href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">
+              <span data-lang="en">GitHub Profile ↗</span>
+              <span data-lang="vi">Trang GitHub cá nhân ↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <div>
+          <div class="kicker" data-lang="en">04 / Skills</div>
+          <div class="kicker" data-lang="vi">04 / Kỹ năng</div>
+          <h2 data-lang="en">Tools &amp; capabilities</h2>
+          <h2 data-lang="vi">Công cụ &amp; năng lực</h2>
+        </div>
+        <p class="section-intro" data-lang="en">
+          Core skills grouped by workflow stage — from cleaning raw records to testing automated pipelines.
+        </p>
+        <p class="section-intro" data-lang="vi">
+          Nhóm kỹ năng theo từng giai đoạn công việc — từ làm sạch dữ liệu thô đến kiểm thử pipeline tự động.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3 data-lang="en">Data Preparation &amp; Analysis</h3>
+          <h3 data-lang="vi">Xử lý &amp; Phân tích Dữ liệu</h3>
+          <div class="tag-cloud">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Data Preprocessing</span>
+            <span class="tag">Data Cleaning</span>
+            <span class="tag">Data Labeling &amp; QA</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3 data-lang="en">Classification &amp; Vietnamese NLP</h3>
+          <h3 data-lang="vi">Phân loại &amp; NLP Tiếng Việt</h3>
+          <div class="tag-cloud">
+            <span class="tag">Rule-based Classification</span>
+            <span class="tag">NLP Fundamentals</span>
+            <span class="tag">PhoBERT</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">Hugging Face Transformers</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3 data-lang="en">Data Pipelines &amp; Testing</h3>
+          <h3 data-lang="vi">Pipeline Dữ liệu &amp; Kiểm thử</h3>
+          <div class="tag-cloud">
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Docker Compose</span>
+            <span class="tag">pytest</span>
+            <span class="tag">dbt</span>
+            <span class="tag">MLflow</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </article>
+
+        <article class="skill-card">
+          <h3 data-lang="en">Workflow &amp; Communication</h3>
+          <h3 data-lang="vi">Quy trình &amp; Giao tiếp</h3>
+          <div class="tag-cloud">
+            <span class="tag" data-lang="en">Technical Documentation</span>
+            <span class="tag" data-lang="vi">Viết tài liệu kỹ thuật</span>
+            <span class="tag" data-lang="en">Labeling Guidelines</span>
+            <span class="tag" data-lang="vi">Quy chuẩn gán nhãn</span>
+            <span class="tag" data-lang="en">Team Collaboration</span>
+            <span class="tag" data-lang="vi">Làm việc nhóm</span>
+            <span class="tag" data-lang="en">Vietnamese / English</span>
+            <span class="tag" data-lang="vi">Tiếng Việt / Tiếng Anh</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="contact-box">
+        <div>
+          <div class="kicker" data-lang="en">05 / Contact</div>
+          <div class="kicker" data-lang="vi">05 / Liên hệ</div>
+          <h3 data-lang="en">Let's connect</h3>
+          <h3 data-lang="vi">Kết nối với mình</h3>
+          <p data-lang="en">
+            Open to Data Analyst, Data Science, and Junior ML/Data Engineering internships or entry-level opportunities, as well as collaborations on Vietnamese NLP and data pipeline projects.
+          </p>
+          <p data-lang="vi">
+            Sẵn sàng trao đổi về cơ hội thực tập / fresher ở mảng Data Analyst, Data Science, ML/Data Pipeline cũng như các dự án hợp tác về NLP tiếng Việt.
+          </p>
+        </div>
+
+        <div class="contact-links">
+          <div class="contact-item">
+            <a href="mailto:buiyennhi096@gmail.com" style="flex:1">
+              <small>Email</small>
+              <strong>buiyennhi096@gmail.com</strong>
+            </a>
+            <button class="copy-pill" id="copy-email" type="button" data-email="buiyennhi096@gmail.com">
+              <span data-lang="en">Copy</span>
+              <span data-lang="vi">Sao chép</span>
+            </button>
+          </div>
+
+          <a class="contact-item" href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">
+            <div>
+              <small>LinkedIn</small>
+              <strong>linkedin.com/in/frenyaa</strong>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <a class="contact-item" href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">
+            <div>
+              <small>GitHub</small>
+              <strong>github.com/Frenyaa</strong>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Yến Nhi</strong> · <span>Data Portfolio</span>
+      </div>
+      <div class="footer-links">
+        <a href="vidimi.html">
+          <span data-lang="en">Vidimi Case Study</span>
+          <span data-lang="vi">Case Study Vidimi</span>
+        </a>
+        <a href="https://www.linkedin.com/in/frenyaa/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a href="https://github.com/Frenyaa" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <span>© 2026</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
